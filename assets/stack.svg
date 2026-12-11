@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="282" viewBox="0 0 860 282" role="img" aria-label="Tech stack: lang: Python, C, C++, Bash; os: Linux, Ubuntu, Kali Linux, WSL2, Docker; security: Burp Suite, libFuzzer, AddressSanitizer, UBSan; tools: Git, GitHub, VS Code, Visual Studio, Claude Code">
+<style>.m{font-family:'Fira Code','JetBrains Mono',Consolas,'D2Coding','DejaVu Sans Mono',monospace}</style>
+<rect x="1" y="1" width="858" height="280" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<path d="M1 13 a12 12 0 0 1 12 -12 h834 a12 12 0 0 1 12 12 v27 h-858 z" fill="#161b22"/>
+<line x1="1" y1="40" x2="859" y2="40" stroke="#30363d"/>
+<circle cx="24" cy="21" r="6.5" fill="#ff5f56"/><circle cx="46" cy="21" r="6.5" fill="#ffbd2e"/><circle cx="68" cy="21" r="6.5" fill="#27c93f"/>
+<text x="430" y="26" text-anchor="middle" class="m" font-size="13" fill="#8b949e">kukhoyeon@ssu-infosec: ~/stack</text>
+<text x="28" y="72" class="m" font-size="17" xml:space="preserve"><tspan fill="#39d353">kukhoyeon@ssu</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">tree -L 1 ~/stack</tspan></text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.4s" fill="freeze"/>
+<text x="28" y="115" class="m" font-size="15" xml:space="preserve"><tspan fill="#484f58">├── </tspan><tspan fill="#58a6ff" font-weight="700">lang/</tspan></text>
+<rect x="210" y="94" width="90.4" height="30" rx="15" fill="#58a6ff" fill-opacity=".10" stroke="#58a6ff" stroke-opacity=".55"/>
+<circle cx="225" cy="109" r="4" fill="#58a6ff"/>
+<text x="236" y="114" class="m" font-size="14" fill="#e6edf3">Python</text>
+<rect x="310.4" y="94" width="48.4" height="30" rx="15" fill="#58a6ff" fill-opacity=".10" stroke="#58a6ff" stroke-opacity=".55"/>
+<circle cx="325.4" cy="109" r="4" fill="#58a6ff"/>
+<text x="336.4" y="114" class="m" font-size="14" fill="#e6edf3">C</text>
+<rect x="368.8" y="94" width="65.2" height="30" rx="15" fill="#58a6ff" fill-opacity=".10" stroke="#58a6ff" stroke-opacity=".55"/>
+<circle cx="383.8" cy="109" r="4" fill="#58a6ff"/>
+<text x="394.8" y="114" class="m" font-size="14" fill="#e6edf3">C++</text>
+<rect x="444" y="94" width="73.6" height="30" rx="15" fill="#58a6ff" fill-opacity=".10" stroke="#58a6ff" stroke-opacity=".55"/>
+<circle cx="459" cy="109" r="4" fill="#58a6ff"/>
+<text x="470" y="114" class="m" font-size="14" fill="#e6edf3">Bash</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur="0.4s" fill="freeze"/>
+<text x="28" y="161" class="m" font-size="15" xml:space="preserve"><tspan fill="#484f58">├── </tspan><tspan fill="#39c5cf" font-weight="700">os/</tspan></text>
+<rect x="210" y="140" width="82" height="30" rx="15" fill="#39c5cf" fill-opacity=".10" stroke="#39c5cf" stroke-opacity=".55"/>
+<circle cx="225" cy="155" r="4" fill="#39c5cf"/>
+<text x="236" y="160" class="m" font-size="14" fill="#e6edf3">Linux</text>
+<rect x="302" y="140" width="90.4" height="30" rx="15" fill="#39c5cf" fill-opacity=".10" stroke="#39c5cf" stroke-opacity=".55"/>
+<circle cx="317" cy="155" r="4" fill="#39c5cf"/>
+<text x="328" y="160" class="m" font-size="14" fill="#e6edf3">Ubuntu</text>
+<rect x="402.4" y="140" width="124" height="30" rx="15" fill="#39c5cf" fill-opacity=".10" stroke="#39c5cf" stroke-opacity=".55"/>
+<circle cx="417.4" cy="155" r="4" fill="#39c5cf"/>
+<text x="428.4" y="160" class="m" font-size="14" fill="#e6edf3">Kali Linux</text>
+<rect x="536.4" y="140" width="73.6" height="30" rx="15" fill="#39c5cf" fill-opacity=".10" stroke="#39c5cf" stroke-opacity=".55"/>
+<circle cx="551.4" cy="155" r="4" fill="#39c5cf"/>
+<text x="562.4" y="160" class="m" font-size="14" fill="#e6edf3">WSL2</text>
+<rect x="620" y="140" width="90.4" height="30" rx="15" fill="#39c5cf" fill-opacity=".10" stroke="#39c5cf" stroke-opacity=".55"/>
+<circle cx="635" cy="155" r="4" fill="#39c5cf"/>
+<text x="646" y="160" class="m" font-size="14" fill="#e6edf3">Docker</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.80s" dur="0.4s" fill="freeze"/>
+<text x="28" y="207" class="m" font-size="15" xml:space="preserve"><tspan fill="#484f58">├── </tspan><tspan fill="#f85149" font-weight="700">security/</tspan></text>
+<rect x="210" y="186" width="124" height="30" rx="15" fill="#f85149" fill-opacity=".10" stroke="#f85149" stroke-opacity=".55"/>
+<circle cx="225" cy="201" r="4" fill="#f85149"/>
+<text x="236" y="206" class="m" font-size="14" fill="#e6edf3">Burp Suite</text>
+<rect x="344" y="186" width="115.6" height="30" rx="15" fill="#f85149" fill-opacity=".10" stroke="#f85149" stroke-opacity=".55"/>
+<circle cx="359" cy="201" r="4" fill="#f85149"/>
+<text x="370" y="206" class="m" font-size="14" fill="#e6edf3">libFuzzer</text>
+<rect x="469.6" y="186" width="174.4" height="30" rx="15" fill="#f85149" fill-opacity=".10" stroke="#f85149" stroke-opacity=".55"/>
+<circle cx="484.6" cy="201" r="4" fill="#f85149"/>
+<text x="495.6" y="206" class="m" font-size="14" fill="#e6edf3">AddressSanitizer</text>
+<rect x="654" y="186" width="82" height="30" rx="15" fill="#f85149" fill-opacity=".10" stroke="#f85149" stroke-opacity=".55"/>
+<circle cx="669" cy="201" r="4" fill="#f85149"/>
+<text x="680" y="206" class="m" font-size="14" fill="#e6edf3">UBSan</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.05s" dur="0.4s" fill="freeze"/>
+<text x="28" y="253" class="m" font-size="15" xml:space="preserve"><tspan fill="#484f58">└── </tspan><tspan fill="#d29922" font-weight="700">tools/</tspan></text>
+<rect x="210" y="232" width="65.2" height="30" rx="15" fill="#d29922" fill-opacity=".10" stroke="#d29922" stroke-opacity=".55"/>
+<circle cx="225" cy="247" r="4" fill="#d29922"/>
+<text x="236" y="252" class="m" font-size="14" fill="#e6edf3">Git</text>
+<rect x="285.2" y="232" width="90.4" height="30" rx="15" fill="#d29922" fill-opacity=".10" stroke="#d29922" stroke-opacity=".55"/>
+<circle cx="300.2" cy="247" r="4" fill="#d29922"/>
+<text x="311.2" y="252" class="m" font-size="14" fill="#e6edf3">GitHub</text>
+<rect x="385.6" y="232" width="98.8" height="30" rx="15" fill="#d29922" fill-opacity=".10" stroke="#d29922" stroke-opacity=".55"/>
+<circle cx="400.6" cy="247" r="4" fill="#d29922"/>
+<text x="411.6" y="252" class="m" font-size="14" fill="#e6edf3">VS Code</text>
+<rect x="494.4" y="232" width="149.2" height="30" rx="15" fill="#d29922" fill-opacity=".10" stroke="#d29922" stroke-opacity=".55"/>
+<circle cx="509.4" cy="247" r="4" fill="#d29922"/>
+<text x="520.4" y="252" class="m" font-size="14" fill="#e6edf3">Visual Studio</text>
+<rect x="653.6" y="232" width="132.4" height="30" rx="15" fill="#d29922" fill-opacity=".10" stroke="#d29922" stroke-opacity=".55"/>
+<circle cx="668.6" cy="247" r="4" fill="#d29922"/>
+<text x="679.6" y="252" class="m" font-size="14" fill="#e6edf3">Claude Code</text>
+</g>
+</svg>
