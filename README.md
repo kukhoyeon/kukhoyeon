@@ -1,66 +1,51 @@
-<!-- 상단 터미널 타이핑 헤더 -->
+<!-- 헤더: 저장소 안의 SVG라 외부 서버가 죽어도 깨지지 않음 -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=700&height=70&lines=Kuk+HoYeon;White+Hat+Hacker;SSU+InfoSec" alt="Kuk HoYeon | White Hat Hacker | SSU InfoSec" />
-  </a>
+  <img src="./assets/header.svg" width="100%" alt="HoYeon Kuk (kukhoyeon) — White Hat Hacker @ SSU InfoSec · pwnable · web · crypto · fuzzing" />
 </div>
 
-<!-- 방문자 수 & 연락처 배지 -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=kukhoyeon&label=VIEWS&color=238636&style=flat-square" alt="Profile views" />
-  <a href="mailto:kukhoyeon07@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-kukhoyeon07@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=39D353" alt="Gmail" />
-  </a>
-  <a href="https://github.com/kukhoyeon">
-    <img src="https://img.shields.io/badge/GitHub-kukhoyeon-0d1117?style=flat-square&logo=github&logoColor=39D353" alt="GitHub" />
-  </a>
+  <a href="mailto:kukhoyeon07@gmail.com"><img src="https://img.shields.io/badge/Gmail-kukhoyeon07@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=39D353" alt="Gmail" /></a>
+  <img src="https://img.shields.io/badge/SSU-InfoSec-0d1117?style=for-the-badge&logoColor=39D353" alt="SSU InfoSec" />
+  <img src="https://img.shields.io/badge/Goal-White_Hat_Hacker-0d1117?style=for-the-badge&labelColor=39D353" alt="Goal: White Hat Hacker" />
 </div>
 
 <br/>
 
-<!-- 좌우 2단 레이아웃 -->
+## <code>&gt;_</code> Now
+
+- 🔍 **Fuzzing** C/C++ parsers with libFuzzer + AddressSanitizer
+- 🛡️ **Open-source vulnerability research** & coordinated disclosure
+- 🏴 **CTF** — Pwnable · Web · Crypto
+
+## <code>&gt;_</code> Tech Stack
+
 <table>
   <tr>
-    <td valign="top" width="52%">
-      <h3><code>&gt;_</code> Profile</h3>
-<pre>
-Name        : HoYeon Kuk (국호연)
-Affiliation : SSU InfoSec
-Goal        : White Hat Hacker
-Focus       : Pwnable, Web, Crypto
-Now         : Fuzzing &amp; OSS Vuln Research
-</pre>
-    </td>
-    <td valign="top" width="48%">
-      <h3><code>&gt;_</code> Tech Stack</h3>
-      <b>Main Languages</b><br/>
-      <img src="https://skillicons.dev/icons?i=py,c,cpp&theme=dark" alt="Python, C, C++" />
-      <br/><br/>
-      <b>Systems &amp; Tools</b><br/>
-      <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,github,vscode,visualstudio&theme=dark" alt="Linux, Ubuntu, Docker, Git, GitHub, VS Code, Visual Studio" />
+    <td align="center" width="140"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,c,cpp,bash&theme=dark" alt="Python, C, C++, Bash" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Systems &amp; Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,github,vscode,visualstudio&theme=dark" alt="Linux, Ubuntu, Docker, Git, GitHub, VS Code, Visual Studio" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Security</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=39D353" alt="Kali Linux" />
+      <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=39D353" alt="Burp Suite" />
+      <img src="https://img.shields.io/badge/libFuzzer-0d1117?style=for-the-badge&logo=llvm&logoColor=39D353" alt="libFuzzer" />
+      <img src="https://img.shields.io/badge/ASan-0d1117?style=for-the-badge&logo=llvm&logoColor=39D353" alt="AddressSanitizer" />
     </td>
   </tr>
 </table>
 
-<br/>
+## <code>&gt;_</code> Activity
 
-<!-- GitHub 통계 & 언어 비율 (저장소 안의 Action이 12시간마다 생성 — 외부 서버 의존 없음) -->
+<!-- 아래 카드는 저장소의 GitHub Action이 12시간마다 직접 생성 — 외부 서버 의존 없음 -->
 <div align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub stats" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most commit language" />
-</div>
-
-<!-- 연속 커밋 스트릭 -->
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=kukhoyeon&hide_border=true&background=0d1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" height="165" alt="GitHub streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="98%" alt="Profile details" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="98.5%" alt="Contributions" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kukhoyeon/kukhoyeon/output/github-contribution-grid-snake-dark.svg" width="98%" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/kukhoyeon/kukhoyeon/output/github-contribution-grid-snake-dark.svg" width="98.5%" alt="Contribution snake" />
 </div>
