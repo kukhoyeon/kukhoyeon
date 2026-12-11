@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="222" viewBox="0 0 860 222" role="img" aria-label="CTF categories: Pwnable, Reversing, Web, Crypto, Forensics, Misc, OSINT, Blockchain">
+<style>.m{font-family:'Fira Code','JetBrains Mono',Consolas,'D2Coding','Malgun Gothic','Apple SD Gothic Neo','DejaVu Sans Mono','Noto Sans CJK KR',monospace}.s{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,'Malgun Gothic','Noto Sans CJK KR',sans-serif}</style>
+<defs><clipPath id="tile"><rect x="0.75" y="0.75" width="203" height="102.5" rx="10"/></clipPath></defs>
+<g transform="translate(0,0)">
+<rect x="0.75" y="0.75" width="203" height="102.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="203" height="5" fill="#f85149" clip-path="url(#tile)"/>
+<text x="190.5" y="30" text-anchor="end" class="m" font-size="11" fill="#484f58">01</text>
+<circle cx="20" cy="38" r="5" fill="#f85149"/>
+<text x="32" y="44" class="s" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing=".5">PWNABLE</text>
+<text x="18" y="78" class="m" font-size="13" fill="#f85149">$ 0x41414141</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;1" dur="0.40s" fill="freeze"/>
+</g>
+<g transform="translate(218.5,0)">
+<rect x="0.75" y="0.75" width="203" height="102.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="203" height="5" fill="#a371f7" clip-path="url(#tile)"/>
+<text x="190.5" y="30" text-anchor="end" class="m" font-size="11" fill="#484f58">02</text>
+<circle cx="20" cy="38" r="5" fill="#a371f7"/>
+<text x="32" y="44" class="s" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing=".5">REVERSING</text>
+<text x="18" y="78" class="m" font-size="13" fill="#a371f7">$ objdump -d ./chal</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.273;1" dur="0.55s" fill="freeze"/>
+</g>
+<g transform="translate(437,0)">
+<rect x="0.75" y="0.75" width="203" height="102.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="203" height="5" fill="#58a6ff" clip-path="url(#tile)"/>
+<text x="190.5" y="30" text-anchor="end" class="m" font-size="11" fill="#484f58">03</text>
+<circle cx="20" cy="38" r="5" fill="#58a6ff"/>
+<text x="32" y="44" class="s" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing=".5">WEB</text>
+<text x="18" y="78" class="m" font-size="13" fill="#58a6ff">$ &lt;script&gt;alert(1)</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.429;1" dur="0.70s" fill="freeze"/>
+</g>
+<g transform="translate(655.5,0)">
+<rect x="0.75" y="0.75" width="203" height="102.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="203" height="5" fill="#d29922" clip-path="url(#tile)"/>
+<text x="190.5" y="30" text-anchor="end" class="m" font-size="11" fill="#484f58">04</text>
+<circle cx="20" cy="38" r="5" fill="#d29922"/>
+<text x="32" y="44" class="s" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing=".5">CRYPTO</text>
+<text x="18" y="78" class="m" font-size="13" fill="#d29922">$ RSA · AES · ECC</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.529;1" dur="0.85s" fill="freeze"/>
+</g>
+<g transform="translate(0,118)">
+<rect x="0.75" y="0.75" width="203" height="102.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="203" height="5" fill="#39c5cf" clip-path="url(#tile)"/>
+<text x="190.5" y="30" text-anchor="end" class="m" font-size="11" fill="#484f58">05</text>
+<circle cx="20" cy="38" r="5" fill="#39c5cf"/>
+<text x="32" y="44" class="s" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing=".5">FORENSICS</text>
+<text x="18" y="78" class="m" font-size="13" fill="#39c5cf">$ strings | grep flag</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.600;1" dur="1.00s" fill="freeze"/>
+</g>
+<g transform="translate(218.5,118)">
+<rect x="0.75" y="0.75" width="203" height="102.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="203" height="5" fill="#db61a2" clip-path="url(#tile)"/>
+<text x="190.5" y="30" text-anchor="end" class="m" font-size="11" fill="#484f58">06</text>
+<circle cx="20" cy="38" r="5" fill="#db61a2"/>
+<text x="32" y="44" class="s" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing=".5">MISC</text>
+<text x="18" y="78" class="m" font-size="13" fill="#db61a2">$ nc chal.ctf 1337</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.652;1" dur="1.15s" fill="freeze"/>
+</g>
+<g transform="translate(437,118)">
+<rect x="0.75" y="0.75" width="203" height="102.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="203" height="5" fill="#f0883e" clip-path="url(#tile)"/>
+<text x="190.5" y="30" text-anchor="end" class="m" font-size="11" fill="#484f58">07</text>
+<circle cx="20" cy="38" r="5" fill="#f0883e"/>
+<text x="32" y="44" class="s" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing=".5">OSINT</text>
+<text x="18" y="78" class="m" font-size="13" fill="#f0883e">$ whois · exif · dig</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.692;1" dur="1.30s" fill="freeze"/>
+</g>
+<g transform="translate(655.5,118)">
+<rect x="0.75" y="0.75" width="203" height="102.5" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="203" height="5" fill="#39d353" clip-path="url(#tile)"/>
+<text x="190.5" y="30" text-anchor="end" class="m" font-size="11" fill="#484f58">08</text>
+<circle cx="20" cy="38" r="5" fill="#39d353"/>
+<text x="32" y="44" class="s" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing=".5">BLOCKCHAIN</text>
+<text x="18" y="78" class="m" font-size="13" fill="#39d353">$ 0xdeadbeef.sol</text>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.724;1" dur="1.45s" fill="freeze"/>
+</g>
+</svg>
