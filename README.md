@@ -1,4 +1,3 @@
-<!-- 헤더 · CTF 카드는 저장소 안 SVG라 외부 서버가 죽어도 깨지지 않음 -->
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="HoYeon Kuk (kukhoyeon) — White Hat Hacker @ SSU InfoSec" />
 </div>
@@ -17,15 +16,11 @@
 
 <h3 align="center">🛠️ Tech Stack</h3>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,bash,linux,ubuntu,docker,git,github,vscode,visualstudio&theme=dark" alt="Python, C, C++, Bash, Linux, Ubuntu, Docker, Git, GitHub, VS Code, Visual Studio" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=39D353" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=39D353" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/libFuzzer-0d1117?style=for-the-badge&logo=llvm&logoColor=39D353" alt="libFuzzer" />
-  <img src="https://img.shields.io/badge/AddressSanitizer-0d1117?style=for-the-badge&logo=llvm&logoColor=39D353" alt="AddressSanitizer" />
-</p>
+<div align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,bash,linux,ubuntu,docker,git,github,vscode,visualstudio&theme=dark&perline=11" alt="Python, C, C++, Bash, Linux, Ubuntu, Docker, Git, GitHub, VS Code, Visual Studio" />
+</div>
 
 <h3 align="center">📈 Activity</h3>
 
@@ -34,6 +29,6 @@
   <img src="https://raw.githubusercontent.com/kukhoyeon/kukhoyeon/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
 </div>
 
-<p align="center">
-  <sub><code>while (alive) { learn(); hack(); disclose_responsibly(); }</code></sub>
-</p>
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="while (alive) { learn(); hack(); disclose_responsibly(); }" />
+</div>
