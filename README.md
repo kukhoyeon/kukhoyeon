@@ -8,6 +8,19 @@
   <img src="https://img.shields.io/badge/Goal-White_Hat_Hacker-0d1117?style=for-the-badge&labelColor=238636" alt="Goal: White Hat Hacker" />
 </p>
 
+<h3 align="center">🛡️ CVEs</h3>
+
+<div align="center">
+
+| CVE | Project | Type | CVSS |
+| :---: | :---: | :---: | :---: |
+| [CVE-2026-160420](https://www.cve.org/CVERecord?id=CVE-2026-160420) | [SoapyRemote](https://github.com/pothosware/SoapyRemote) | Integer underflow | 7.5 High |
+| [CVE-2026-160421](https://www.cve.org/CVERecord?id=CVE-2026-160421) | [SoapyRemote](https://github.com/pothosware/SoapyRemote) | Divide by zero | 7.5 High |
+
+Write-ups: [kukhoyeon.github.io](https://kukhoyeon.github.io)
+
+</div>
+
 <h3 align="center">🚩 CTF</h3>
 
 <div align="center">
